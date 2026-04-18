@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Executive Presentation Script — Retail Analytics</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOOLBAR -->
+<div class="toolbar">
+  <span class="toolbar-label">Presentation Script</span>
+  <div class="toolbar-btns">
+    <button class="btn" onclick="window.print()">⎙ Print</button>
+    <button class="btn" id="teleBtn" onclick="toggleTele()">⊞ Teleprompter Mode</button>
+    <button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Top</button>
+  </div>
+</div>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-label">Executive Presentation — Video Script</div>
+  <h1>Retail Analytics<span>Insights Report</span></h1>
+  <p class="cover-sub">A comprehensive analysis of global online retail performance, customer behaviour, and revenue drivers — presented to the CEO &amp; CMO.</p>
+  <div class="cover-meta">
+    <div class="meta-item"><label>Prepared by</label><span>Data Analytics Team</span></div>
+    <div class="meta-item"><label>Tools Used</label><span>Power BI &amp; Tableau</span></div>
+    <div class="meta-item"><label>Est. Duration</label><span>~5 Minutes</span></div>
+    <div class="meta-item"><label>Source</label><span>TATA iQ — Online Retail Dataset</span></div>
+  </div>
+</div>
+
+<!-- KEY METRICS STRIP -->
+<div class="findings-strip">
+  <div class="finding-item">
+    <div class="finding-num">£1.1M+</div>
+    <div class="finding-label">Total Sales Revenue (Ex. UK)</div>
+  </div>
+  <div class="finding-item">
+    <div class="finding-num">#1</div>
+    <div class="finding-label">EIRE — Top Revenue Country</div>
+  </div>
+  <div class="finding-item">
+    <div class="finding-num">4</div>
+    <div class="finding-label">Business Questions Answered</div>
+  </div>
+  <div class="finding-item">
+    <div class="finding-num">19%</div>
+    <div class="finding-label">Customers Spent More on 2nd Order</div>
+  </div>
+  <div class="finding-item">
+    <div class="finding-num">7</div>
+    <div class="finding-label">RFM Customer Segments Identified</div>
+  </div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc">
+  <h2>Script Structure</h2>
+  <div class="toc-grid">
+    <div class="toc-item" onclick="document.getElementById('s0').scrollIntoView({behavior:'smooth'})">
+      <span class="toc-num">00</span>
+      <span class="toc-title">Opening &amp; Data Preparation</span>
+    </div>
+    <div class="toc-item" onclick="document.getElementById('s1').scrollIntoView({behavior:'smooth'})">
+      <span class="toc-num">01</span>
+      <span class="toc-title">Q1 — Country-wise Sales Performance</span>
+    </div>
+    <div class="toc-item" onclick="document.getElementById('s2').scrollIntoView({behavior:'smooth'})">
+      <span class="toc-num">02</span>
+      <span class="toc-title">Q2 — Sales Revenue by Country (Ex. UK)</span>
+    </div>
+    <div class="toc-item" onclick="document.getElementById('s3').scrollIntoView({behavior:'smooth'})">
+      <span class="toc-num">03</span>
+      <span class="toc-title">Q3 — Sales Trend: EIRE, Germany &amp; Netherlands</span>
+    </div>
+    <div class="toc-item" onclick="document.getElementById('s4').scrollIntoView({behavior:'smooth'})">
+      <span class="toc-num">04</span>
+      <span class="toc-title">Q4 — Purchase Frequency &amp; Customer Latency</span>
+    </div>
+    <div class="toc-item" onclick="document.getElementById('s5').scrollIntoView({behavior:'smooth'})">
+      <span class="toc-num">05</span>
+      <span class="toc-title">Closing &amp; Recommendations</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- SECTION 0: OPENING -->
+<div class="script-section" id="s0">
+  <div class="section-header">
+    <div class="section-number">00</div>
+    <div class="section-title-block">
+      <h2>Opening &amp; Data Preparation</h2>
+      <span class="section-tag">Introduction</span>
+      <span class="duration-badge">~45 seconds</span>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Opening</div>
+      <div class="visual-hint">Face camera directly. Speak with confidence. No visual needed yet.</div>
+    </div>
+    <div class="script-text">
+      <p>Good [morning/afternoon]. Thank you for your time today. I'm here to walk you through a data-driven analysis of our online retail performance — specifically addressing the four strategic questions you raised. My goal is to give you clear, actionable insights you can use immediately.</p>
+      <p>Before diving into the findings, I want to briefly walk you through the data preparation process, because good analysis starts with clean data.</p>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Data Prep</div>
+      <div class="visual-hint">You can reference this verbally — no slide needed, or show a simple data table screenshot.</div>
+    </div>
+    <div class="script-text">
+      <p>We worked with an online retail transactional dataset spanning <span class="emphasis">January through July 2011</span>, covering invoices, stock codes, quantities, unit prices, customer IDs, and country of purchase.</p>
+      <p>During the data cleaning phase, I removed records with <span class="emphasis">negative quantities</span> — these represented returns and cancellations which would have skewed our sales figures. I also excluded transactions with <span class="emphasis">null customer IDs</span>, as these couldn't be attributed to tracked buyer behaviour. Unit prices of zero were likewise filtered out to avoid distorting revenue calculations.</p>
+      <p>For the geographic analysis, <span class="emphasis">United Kingdom transactions were excluded</span> from the international comparisons, as the UK represents the home market and operates under different commercial dynamics — allowing us to focus on international expansion opportunities. The result is a clean, reliable dataset that forms the foundation of everything I'll present today.</p>
+    </div>
+  </div>
+</div>
+
+
+<!-- SECTION 1 -->
+<div class="script-section" id="s1">
+  <div class="section-header">
+    <div class="section-number">01</div>
+    <div class="section-title-block">
+      <h2>Which Countries Have Strong Online Retail Buying Behaviour?</h2>
+      <span class="section-tag">CEO Question 1</span>
+      <span class="duration-badge">~60 seconds</span>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Slide: Top 5 Countries by Sales (Bar Chart)</div>
+      <div class="visual-hint">Power BI — Country Wise Performance for Sales (green bars). Reference Netherlands at top.</div>
+    </div>
+    <div class="script-text">
+      <p>The first question was: <em>"Which countries have strong online retail buying behaviour?"</em> To answer this, I looked at both sales quantity and sales revenue across all international markets.</p>
+      <p>Looking at the <span class="emphasis">Top 5 Countries by Quantity Sold</span>, the results are clear. <span class="stat">Netherlands</span> leads significantly with over <span class="stat">73,000 units</span> sold, followed by EIRE at approximately <span class="stat">58,700</span>, Germany at <span class="stat">48,900</span>, France at <span class="stat">41,000</span>, and Australia at <span class="stat">40,900</span>. These five countries represent our strongest international markets in terms of pure purchase volume.</p>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Slide: Bottom 5 Countries (Red bars)</div>
+      <div class="visual-hint">Reference Saudi Arabia and USA at bottom — small quantities only.</div>
+    </div>
+    <div class="script-text">
+      <p>Equally important is the flip side — the <span class="emphasis">Bottom 5 countries by sales quantity</span>: Saudi Arabia, USA, Bahrain, Czech Republic, and Brazil. These countries show very low purchase volumes — in some cases fewer than <span class="stat">100–360 units</span> over the entire period. This tells us these are currently underperforming markets and likely not worth heavy investment without further investigation.</p>
+    </div>
+  </div>
+
+  <div class="callout" data-label="Key Insight">
+    <p><strong>Netherlands and EIRE are your strongest international online retail markets by volume.</strong> These are the markets that genuinely understand and engage with online buying — a strong signal for where to prioritise marketing spend and inventory planning.</p>
+  </div>
+</div>
+
+
+<!-- SECTION 2 -->
+<div class="script-section" id="s2">
+  <div class="section-header">
+    <div class="section-number">02</div>
+    <div class="section-title-block">
+      <h2>Which Countries Are Generating the Most Sales Revenue?</h2>
+      <span class="section-tag">CEO Question 2</span>
+      <span class="duration-badge">~70 seconds</span>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Slide: Sales Revenue by Country (Tableau — blue bars)</div>
+      <div class="visual-hint">Tableau dashboard — bar chart showing country revenues. Reference the long EIRE bar at top.</div>
+    </div>
+    <div class="script-text">
+      <p>The second question asked us to identify the countries driving the most revenue — excluding the UK. This is slightly different from just volume, because a country might buy many low-value items or fewer high-value ones.</p>
+      <p>The revenue picture tells an interesting story. <span class="stat">EIRE leads with £124,720</span>, followed by Netherlands at <span class="stat">£104,228</span>, Germany at <span class="stat">£95,392</span>, France at <span class="stat">£73,990</span>, and Australia at <span class="stat">£60,312</span>. Notably, EIRE — which ranked second in quantity — actually leads in revenue, suggesting its customers are purchasing <span class="emphasis">higher-value products</span>.</p>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Slide: Pareto Chart — Country Sales Revenue</div>
+      <div class="visual-hint">Power BI Product Performance page — Pareto curve. Reference the steep early curve levelling off.</div>
+    </div>
+    <div class="script-text">
+      <p>The Pareto analysis is particularly valuable for strategic decisions. The curve shows that <span class="emphasis">just 5 countries — EIRE, Netherlands, Germany, France, and Australia — contribute approximately 80% of total international revenue</span>. The remaining 30+ countries collectively account for the rest. This is a classic 80/20 pattern, and it has direct implications for where we should focus resources.</p>
+      <p>The median revenue box plot further confirms that while individual country revenues vary widely, the median transaction values cluster in a relatively tight band — suggesting consistent basket sizes across most markets, with outliers at the top end driven by EIRE and Netherlands.</p>
+    </div>
+  </div>
+
+  <div class="callout" data-label="Strategic Recommendation">
+    <p>Focus international expansion investment on <strong>EIRE, Netherlands, and Germany</strong> — they deliver both volume and value. Countries like Singapore, Belgium, and Finland show <strong>moderate revenue with growth potential</strong> and merit consideration for targeted campaigns.</p>
+  </div>
+</div>
+
+
+<!-- SECTION 3 -->
+<div class="script-section" id="s3">
+  <div class="section-header">
+    <div class="section-number">03</div>
+    <div class="section-title-block">
+      <h2>Which Country Among EIRE, Germany &amp; Netherlands Has Picked Up Sales in the Last 3 Months?</h2>
+      <span class="section-tag">CMO Question 3</span>
+      <span class="duration-badge">~70 seconds</span>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Slide: Sales Trend — Line Charts (3 metrics)</div>
+      <div class="visual-hint">Power BI Sales Trend page — three line charts: Quantity, Revenue, Invoice Count by month.</div>
+    </div>
+    <div class="script-text">
+      <p>This is one of the most strategically important findings today. The CMO asked specifically which of the three top markets has shown growth momentum in the last three months — May, June, and July 2011.</p>
+      <p>Looking at the sales trend charts across all three metrics — quantity sold, revenue, and invoice count — a clear story emerges. <span class="emphasis">EIRE shows a strong and consistent upward trajectory</span> from April onwards. Its revenue line climbs steeply through May and July, reaching <span class="stat">nearly £47,000</span> in July — its highest point in the dataset. Its invoice count also rises significantly, meaning more transactions, not just larger ones.</p>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Slide: Tableau — EIRE, Germany, Netherlands Trend</div>
+      <div class="visual-hint">Tableau dashboard page 3 — multi-line chart. Reference the EIRE blue line surging up.</div>
+    </div>
+    <div class="script-text">
+      <p>By contrast, <span class="emphasis">Netherlands shows a declining trend</span> from its strong January start, falling sharply in the latter months. Germany remains relatively stable but does not show the same growth trajectory as EIRE. The Tableau dashboard confirms this pattern across revenue, quantity, and order count simultaneously.</p>
+      <p>This means <span class="stat">EIRE is the market that has genuinely picked up momentum</span> in the last three months of our data. If the CMO is considering where to deploy a campaign or increase marketing investment, EIRE presents both the strongest baseline and the strongest growth signal.</p>
+    </div>
+  </div>
+
+  <div class="callout" data-label="CMO Takeaway">
+    <p><strong>EIRE is your growth market.</strong> It leads in revenue, it's accelerating in volume, and it's generating more repeat invoices. Netherlands, despite strong volume, is showing signs of saturation or declining engagement and may benefit from a retention-focused strategy.</p>
+  </div>
+</div>
+
+
+<!-- SECTION 4 -->
+<div class="script-section" id="s4">
+  <div class="section-header">
+    <div class="section-number">04</div>
+    <div class="section-title-block">
+      <h2>How Often Are Customers Buying, and What's the Purchase Latency?</h2>
+      <span class="section-tag">CMO Question 4</span>
+      <span class="duration-badge">~75 seconds</span>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Slide: Purchase Frequency Histogram</div>
+      <div class="visual-hint">Power BI — Purchase Frequency page. Reference the tall bar at 1–2 purchases sharply dropping off.</div>
+    </div>
+    <div class="script-text">
+      <p>The fourth question digs into customer purchasing behaviour — specifically, how many times are customers buying, and what's the latency between their first and second purchase?</p>
+      <p>The purchase frequency histogram tells a stark story. The <span class="emphasis">overwhelming majority of customers — over 1,300 — make only 1 purchase</span> in the observed period. The number drops sharply to about 560 for two purchases, and continues to decline steeply from there. This right-skewed distribution is very typical of online retail, but it flags a critical challenge: <span class="stat">we are not converting enough one-time buyers into repeat customers.</span></p>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Slide: Customer Purchase Latency (Tableau)</div>
+      <div class="visual-hint">Tableau — page 5. Heat-map style table showing months to repeat purchase. Reference 88% one-time in January.</div>
+    </div>
+    <div class="script-text">
+For customers acquired in later months, the one-time purchase rate actually drops — July customers show just
+spent more on their second order</span> than their first. This means most returning customers actually decrease their basket size on the second visit — a pattern that should inform our loyalty and upsell strategies.</p>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Slide: RFM Segments (Power BI)</div>
+bar charts for recency, frequency, monetary. Reference Big Spenders vs Look-Out Buyers.</div>
+    </div>
+    <div class="script-text">
+      <p>To understand the customer base holistically, we segmented all customers using RFM analysis — that's Recency, Frequency, and Monetary value. Seven distinct segments emerged. The largest group is <span class="emphasis">Look-Out Buyers</span> — nearly 2,000 customers who are recent but infrequent. <span class="emphasis">Big Spenders</span> have high monetary value but low frequency, while <span class="emphasis">Best Customers</span> are small in number but extremely high-value — high frequency, high spend, and recent activity.</p>
+      <p>The RFM table shows Best Customers have an average spend of <span class="stat">£7,447</span> compared to just <span class="stat">£117</span> for Occasional Buyers. This segmentation is directly actionable — different segments need different communication strategies, different offers, and different retention tactics.</p>
+    </div>
+  </div>
+
+  <div class="callout" data-label="CMO Action Item">
+automated follow-up emails at the 30-day mark</strong>, personalised product recommendations, or a loyalty programme targeting Look-Out Buyers specifically.</p>
+  </div>
+</div>
+
+
+<!-- SECTION 5: CLOSE -->
+<div class="script-section" id="s5">
+<div class="section-header">
+    <div class="section-number">05</div>
+    <div class="section-title-block">
+      <h2>Closing Summary &amp; Recommendations</h2>
+      <span class="section-tag">Wrap-Up</span>
+      <span class="duration-badge">~40 seconds</span>
+    </div>
+  </div>
+
+  <div class="script-block">
+    <div class="script-sidebar">
+      <div class="slide-ref">Final slide or camera</div>
+      <div class="visual-hint">Return to camera. Speak directly and confidently. Invite questions.</div>
+    </div>
+    <div class="script-text">
+      <p>To summarise the four key findings from our analysis:</p>
+      <p>First, <span class="emphasis">Netherlands and EIRE lead in online retail buying behaviour</span> by purchase volume internationally. Second, <span class="emphasis">EIRE, Netherlands, Germany, Asc;, France, and Australia drive approximately 80% of international revenue</span> — a clear indication of where to focus. Third, <span class="emphasis">EIRE is the standout growth market</span> in the last three months, with increasing revenue, volume, and invoice frequency. And fourth, <span class="emphasis">customer retention is our biggest commercial opportunity</span> — with a high one-time buyer rate and only  Asc; of returning customers spending more on their second order.</p>
+      <p>The data is telling a consistent story: we have a strong core market in EIRE that's growing, and a Asc; that, if addressed, could unlock significant incremental revenue without acquiring a single new customer.</p>
+      <p>I'm happy to go deeper on any of these areas, or discuss specific next steps. Thank you.</p>
+    </div>
+  </div>
+
+  <div class="gold-rule"></div>
+
+  <div class="script-block">
+    <div class Asc;="script-sidebar">
+      <div class="slide-ref">Timing Check</div>
+      <div class="visual-hint">Aim for ~5 min total. Practice with a timer. The script is written for ~5:00 at a Asc; pace.</div>
+    </div>
+    <div class="script-text">
+      <p><strong>Approximate timing:</strong> Opening (45s) + Q1 (60s) + Q2 (70 Asc;) + Q3 (70s) + Q4 (75s) + Close (40s) = <span class="stat">~6 min 0 sec</span>. Speak at a relaxed, executive pace. You can tighten each section by  Asc; to hit exactly 5 minutes. Avoid reading verbatim — use this as speaking notes and speak naturally.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <span>TATA iQ — Retail Analytics Presentation Script</span>
+  <span class="footer-brand">Confidential — Internal Use Only</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
